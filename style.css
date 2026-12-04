@@ -7,25 +7,43 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
 .header .nav-play{display:inline-flex;align-items:center;min-height:44px}
-.download-hint a {
+.download-layout { display: block; }
+.download-intro, .download-platforms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 3vw, 36px);
+}
+.download-intro { align-items: end; margin-bottom: 32px; }
+.download-intro > p:not(.eyebrow) { margin: 0; max-width: 42ch; }
+.download-intro h2 { margin-top: 10px; }
+.download-platforms { align-items: start; }
+.download-card { min-width: 0; }
+.download-card .platform { font-size: .925rem; margin-bottom: 21px; }
+.download-card .button { width: 100%; }
+.download-card .file-info {
   display: flex;
-  width: fit-content;
-  min-height: 44px;
-  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin: 9px 0 17px;
+  color: var(--muted);
+  font-size: .8125rem;
 }
-.demo-guidance {
-  margin: 18px 0;
-  padding-left: 14px;
-  border-left: 2px solid var(--ochre);
-  color: var(--ink);
-  font-size: 14px;
-  line-height: 1.5;
+.download-card .download-hint { font-size: .9375rem; }
+@media (min-width: 701px) {
+  .download-card .download-hint { min-height: 3.2em; }
 }
-.demo-guidance p + p { margin-top: 12px; }
-.demo-guidance strong { display: block; }
+.download-card .checksum { padding-top: 4px; font-size: .875rem; }
+.download-card .checksum summary { padding-block: 12px; min-height: 44px; }
+.download-card .checksum p + p, .download-card .checksum button ~ p { margin-top: .75rem; }
+.download-notice { margin-top: 22px; max-width: 86ch; color: #d7d4c6; font-size: .9rem; }
+.download-notice a { color: #f0d7a9; text-underline-offset: 3px; }
+@media (max-width: 700px) {
+  .download-intro, .download-platforms { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .download-intro { margin-bottom: 22px; }
+}
 #install-site[hidden] { display: none; }
 .practical-heading a { text-decoration: underline; text-underline-offset: 3px; }
-.demo-guidance a { text-decoration: underline; text-underline-offset: 2px; }
 @media(max-width:700px){.download-hint,.scan-box p,.scan-caveat,.scan-box a,.checksum{font-size:12px}.scan-box strong{font-size:13px}}
 
 .exhibit {

@@ -23,15 +23,17 @@ lightbox.addEventListener('close', () => {
   opener?.focus({preventScroll: true});
 });
 
-document.querySelector('#copy-hash').addEventListener('click', async () => {
-  const status = document.querySelector('#copy-status');
-  try {
-    await navigator.clipboard.writeText(document.querySelector('#file-hash').textContent);
-    status.textContent = 'Copied.';
-  } catch {
-    status.textContent = 'Select and copy the checksum above.';
-  }
-});
+for (const details of document.querySelectorAll('.checksum')) {
+  const status = details.querySelector('[role="status"]');
+  details.querySelector('button').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(details.querySelector('code').textContent);
+      status.textContent = 'Copied.';
+    } catch {
+      status.textContent = 'Select and copy the checksum above.';
+    }
+  });
+}
 
 const sticky = document.querySelector('.mobile-download');
 if ('IntersectionObserver' in window) {

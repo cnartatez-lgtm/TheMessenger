@@ -1,8 +1,8 @@
 # The Messenger
 
-The public home of the Android development demo: https://cnartatez-lgtm.github.io/TheMessenger/
+The public home of the Windows and Android development demos: https://cnartatez-lgtm.github.io/TheMessenger/
 
-A mobile-first English landing page with gameplay captures, four interactive 3D models from the game, development artwork and a direct APK download. GitHub Pages hosts the site and GitHub Releases serves the APK.
+A mobile-first English landing page with gameplay captures, four interactive 3D models from the game and development artwork. GitHub Pages hosts the site. The download cards link to platform-specific files on GitHub Releases.
 
 Created by Christian Nartatez under the leadership of the pastors of EIC Paris.
 
@@ -14,7 +14,11 @@ To rebuild the viewer dependency with Three.js 0.187.0 and esbuild 0.28.2 instal
 
 For a new APK, create a new release tag, scan that exact file, and update the download URL, file size, version, build date, scan result and SHA-256 together. Never carry a prior scan result over to a different APK. Keep the private Unity project out of this repository.
 
-## Current demo
+## Windows demo
+
+The [Windows x64 ZIP](https://github.com/cnartatez-lgtm/TheMessenger/releases/download/windows-demo-20261127/The-Messenger-Windows-x64.zip) contains the portable build of 27 November 2026 (127,866,915 bytes). Extract it, open the `Windows` folder and run `The Messenger.exe` with its accompanying files. The SHA-256 is `e16925ac1b38e94b1f80ec349cf267286e68f90c06924c22bc129b5fb3d39c6e`.
+
+## Android demo
 
 - Version: 0.1.0, Free Movement build of 18 November 2026
 - File: `TheMessenger-Android.apk`
