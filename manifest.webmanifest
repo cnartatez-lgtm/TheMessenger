@@ -2,7 +2,7 @@
   "id": "./",
   "name": "The Messenger",
   "short_name": "The Messenger",
-  "description": "Explore Tychicus’s journey through Jerusalem, see the game artwork and try the Windows and Android demos.",
+  "description": "Explore Tychicus’s journey through Jerusalem, see the game artwork and try the Windows, Mac and Android demos.",
   "lang": "en",
   "start_url": "./",
   "scope": "./",

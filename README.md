@@ -1,6 +1,6 @@
 # The Messenger
 
-The public home of the Windows and Android development demos: https://cnartatez-lgtm.github.io/TheMessenger/
+The public home of the Windows, macOS and Android development demos: https://cnartatez-lgtm.github.io/TheMessenger/
 
 A mobile-first English landing page with gameplay captures, four interactive 3D models from the game and development artwork. GitHub Pages hosts the site. The download cards link to platform-specific files on GitHub Releases.
 
@@ -17,6 +17,10 @@ For a new APK, create a new release tag, scan that exact file, and update the do
 ## Windows demo
 
 The [Windows x64 ZIP](https://github.com/cnartatez-lgtm/TheMessenger/releases/download/windows-demo-20261127/The-Messenger-Windows-x64.zip) contains the portable build of 27 November 2026 (127,866,915 bytes). Extract it, open the `Windows` folder and run `The Messenger.exe` with its accompanying files. The SHA-256 is `e16925ac1b38e94b1f80ec349cf267286e68f90c06924c22bc129b5fb3d39c6e`.
+
+## Mac demo
+
+The [universal macOS ZIP](https://github.com/cnartatez-lgtm/TheMessenger/releases/download/macos-demo-20261204/The-Messenger-macOS-Universal.zip) contains the development build of 4 December 2026 for Apple Silicon and Intel (134,518,497 bytes). Unzip and open The Messenger.app. The build is ad hoc signed and has not been notarized by Apple. SHA-256: `1cb78c3f179d07d04ba4e38ff9957f02afa051c80e6dcc6cda53af2c2110233c`.
 
 ## Android demo
 
