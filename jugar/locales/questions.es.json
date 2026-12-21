@@ -1,0 +1,38 @@
+[
+  {
+    "question": "«Dime, ¿cuál dijo Jesús que era el mandamiento más importante de la ley?»",
+    "answers": [
+      "Ama al Señor tu Dios en todo lo que piensas, en todo lo que sientes, y en todo lo que haces.",
+      "Tener las sandalias más brillantes de toda Jerusalén."
+    ],
+    "correctIndex": 0,
+    "reference": "Mateo 22:36–38 · VBL"
+  },
+  {
+    "question": "«¿Y cuál dijo Jesús que era el segundo mandamiento?»",
+    "answers": [
+      "Nunca le prestes tu burro favorito a tu vecino.",
+      "Ama a tu prójimo como a ti mismo."
+    ],
+    "correctIndex": 1,
+    "reference": "Mateo 22:39 · VBL"
+  },
+  {
+    "question": "«¿Qué dijo Jesús sobre el sábado?»",
+    "answers": [
+      "El sábado fue hecho para beneficio de ustedes, y no ustedes para beneficio del sábado.",
+      "El sábado se hizo para que descansaran los burros del mercado."
+    ],
+    "correctIndex": 0,
+    "reference": "Marcos 2:27 · VBL"
+  },
+  {
+    "question": "«Según Jesús, ¿permite la ley hacer el bien en sábado?»",
+    "answers": [
+      "Solo si nadie se da cuenta.",
+      "De modo que sí, es permitido hacer el bien en Sábado."
+    ],
+    "correctIndex": 1,
+    "reference": "Mateo 12:10–12 · VBL"
+  }
+]

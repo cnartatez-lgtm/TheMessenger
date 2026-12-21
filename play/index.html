@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#122931">
+  <link rel="icon" type="image/svg+xml" href="./brand/letter-seal.svg">
+  <title>The Messenger · The Letter</title>
+  <meta name="description" content="Play in English. Cross Jerusalem and reach the Fish Gate with your letter before the ink fades.">
+  <link rel="canonical" href="https://cnartatez-lgtm.github.io/TheMessenger/play/">
+  <link rel="alternate" hreflang="en" href="https://cnartatez-lgtm.github.io/TheMessenger/play/">
+  <link rel="alternate" hreflang="es" href="https://cnartatez-lgtm.github.io/TheMessenger/jugar/">
+  <link rel="apple-touch-icon" href="../assets/letter-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="The Messenger · The Letter">
+  <meta property="og:description" content="Play in English. Cross Jerusalem and reach the Fish Gate with your letter before the ink fades.">
+  <meta property="og:url" content="https://cnartatez-lgtm.github.io/TheMessenger/play/">
+  <meta property="og:image" content="https://cnartatez-lgtm.github.io/TheMessenger/assets/the-messenger-jerusalem.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="module" crossorigin src="./assets/index-DPqnUk4z.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-ClFS6Moy.css">
+</head>
+<body>
+  <main>
+    <div class="stage">
+      <div id="horizon" aria-hidden="true"></div>
+      <canvas id="world" data-aria="viewer"></canvas>
+      <section id="prologue" hidden>
+        <div id="cover">
+          <div class="frontispiece">
+            <div class="crest" aria-hidden="true"><i></i><img src="./brand/letter-seal.svg" alt=""><i></i></div>
+            <h1><span data-label="article"></span><b data-label="name"></b></h1>
+            <div class="locale" data-label="heading"></div>
+            <div id="start-options">
+              <button id="new-game">
+                <svg viewBox="0 0 24 24"><path d="M7 3.5 20 12 7 20.5Z" fill="currentColor"/></svg>
+                <span data-label="newGame"></span>
+              </button>
+              <button id="continue-game" disabled>
+                <svg viewBox="0 0 24 24"><path d="M4 10a8.6 8.6 0 1 1 1 6M4 4v6h6m2-3v5l3 2"/></svg>
+                <span data-label="continueGame"></span><small></small>
+              </button>
+              <button id="tutorial">
+                <svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14m-7-11 4 1m6 0 4-1M5 13l4 1m6 0 4-1"/></svg>
+                <span data-label="tutorial"></span>
+              </button>
+            </div>
+            <div id="overwrite" hidden>
+              <p data-label="startOver"></p>
+              <button id="replace" data-label="newGame"></button>
+              <button id="cancel" data-label="back"></button>
+            </div>
+            <small id="volatile" hidden data-label="temporary"></small>
+          </div>
+        </div>
+        <div id="reel" hidden>
+          <div id="bars"></div>
+          <div id="slate"><span data-label="act"></span><strong data-label="episode"></strong></div>
+          <div id="caption" role="status" hidden><small></small><span></span></div>
+          <div class="transport">
+            <button data-music data-aria="music" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 17V6l11-3v12M9 10l11-3"/><g fill="currentColor"><ellipse cx="6" cy="17.5" rx="3" ry="2.4"/><ellipse cx="17" cy="15.5" rx="3" ry="2.4"/></g><path class="off" d="M3 3l18 18"/></svg></button>
+            <button id="voice" data-aria="soundtrack" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg></button>
+            <button id="skip"><span data-label="skip"></span><svg viewBox="0 0 24 24"><path d="M4 5l12 7-12 7ZM20 5v14"/></svg></button>
+          </div>
+        </div>
+      </section>
+      <div id="alley" hidden>
+        <div id="tour" hidden>
+          <button id="tour-map" data-aria="showMap" aria-keyshortcuts="M"></button>
+          <div id="tour-actions">
+            <button data-music data-aria="music" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 17V6l11-3v12M9 10l11-3"/><g fill="currentColor"><ellipse cx="6" cy="17.5" rx="3" ry="2.4"/><ellipse cx="17" cy="15.5" rx="3" ry="2.4"/></g><path class="off" d="M3 3l18 18"/></svg></button>
+            <button id="tour-voice" data-aria="soundtrack" aria-pressed="true">
+              <svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg>
+            </button>
+            <button id="tour-skip" data-label="skipWalk"></button>
+            <button id="tour-replay" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 2.2 8"/><path class="play-cue" d="M11 8v8l6-4Z"/><path class="stop-cue" d="M10 10h5v5h-5z"/></svg>
+              <span data-label="replayGuide"></span>
+            </button>
+          </div>
+          <div id="trail" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div id="tour-marker" aria-hidden="true">
+            <b></b>
+            <svg viewBox="0 0 44 38"><path d="M3 10 L14 10 14 2 30 2 30 10 41 10 22 34 Z"/></svg>
+          </div>
+          <div id="tour-window">
+            <div role="status"><small></small><strong></strong><p></p></div>
+            <div id="action-sample" hidden aria-hidden="true">
+              <i></i><span></span><kbd></kbd>
+              <svg class="example-touch" viewBox="0 0 32 40"><path d="M9 19V5a3 3 0 0 1 6 0v11c1-3 5-3 6 0 2-2 5-.9 5 2 3-1 5 1 5 4v6l-4 9H12L2 23c-2-4 2-7 5-4l2 2Z"/></svg>
+            </div>
+            <button id="tour-next" aria-keyshortcuts="E"></button>
+          </div>
+        </div>
+        <aside id="letter" hidden>
+          <small data-label="verseRef"></small><div></div>
+        </aside>
+        <div id="trip">
+        <button id="objective" data-aria="showMap" aria-keyshortcuts="M">
+          <span id="beacon" data-aria="gateSign">
+            <svg viewBox="0 0 34 24"><path d="M3 12Q13 -2 31 19V5Q13 26 3 12Z"/></svg>
+            <i></i>
+          </span>
+          <span><small><span data-label="district"></span> · <span id="metres"></span></small><b data-label="destination"></b></span>
+          <svg id="map-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5l7-2 6 3 7-2v15l-7 2-6-3-7 2ZM9 3v15m6-12v15"/></svg>
+        </button>
+        <button id="ink" hidden data-aria="readLetter" aria-keyshortcuts="L" aria-expanded="true">
+          <img src="./brand/letter-seal.svg" alt="">
+          <span data-label="ink"></span><b></b>
+        </button>
+        </div>
+        <div id="faith" role="meter" aria-valuemin="0" aria-valuemax="10" data-aria="faith">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3l2.7 10.1L28 16l-9.3 2.9L16 29l-2.7-10.1L4 16l9.3-2.9Z"/><path d="m6 6 3 3m14 0 3-3M6 26l3-3m14 0 3 3"/></svg>
+          <span><small data-label="faith"></small> <b id="points"></b><i><em></em></i></span>
+        </div>
+        <button id="lesson-voice" data-aria="soundtrack" aria-pressed="true" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg>
+        </button>
+        <div id="landmarks" aria-hidden="true">
+          <div id="market-sign" hidden><span data-label="market"></span></div>
+          <div id="pin" hidden><span>P</span><i></i></div>
+        </div>
+        <div id="awareness" role="status">
+          <svg viewBox="0 0 32 24"><path d="M2 12Q16 -5 30 12Q16 29 2 12Z"/><circle cx="16" cy="12" r="5"/><path class="shut" d="M4 23 28 1"/></svg>
+          <span></span>
+        </div>
+        <button id="camera" data-aria="switchCamera" aria-pressed="false" aria-keyshortcuts="V">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 1v11H2V8q0-1 1-1Z"/><circle cx="12" cy="12.7" r="3.8"/></svg>
+          <span data-label="cameraFree"></span><kbd>V</kbd>
+        </button>
+        <div id="stick" data-aria="moveHero" role="group">
+          <svg viewBox="0 0 100 100"><path d="M44 11L50 5L56 11M44 89L50 95L56 89M11 44L5 50L11 56M89 44L95 50L89 56"/></svg>
+          <div id="thumb"></div><small id="pace"></small>
+        </div>
+        <div id="moves">
+          <button id="jump" data-aria="jump">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="27" cy="8" r="4" fill="currentColor"/>
+              <path d="M8 20l9-6 10 4 7-1 6-10m-15 11-7 10 11-2 7 9m-18-7-6 9-9-2" stroke-width="4"/>
+              <path d="M5 43h10m16-2h13M19 11l-9-3-7 5" stroke-width="2"/>
+            </svg>
+            <span data-label="jump"></span><kbd data-label="jumpKey"></kbd>
+          </button>
+          <button id="sneak" data-aria="stealthHint" aria-pressed="false">
+            <svg viewBox="0 0 48 48"><path d="M12 29q3-18 12-23 9 2 12 23l8 7-20 8-20-8z" fill="#c9995444"/><path d="M12 29l6-9 10-4 8 13-12 10zM15 30l9-4 9 4m-15-6 3 1m6 0 3-1"/></svg>
+            <span data-label="sneak"></span><kbd>C</kbd>
+          </button>
+          <button id="flour" data-aria="flourHint">
+            <svg viewBox="0 0 48 48"><path d="M19 14l-5-9 10 2 10-2-5 9c16 17 14 29-5 29S3 31 19 14Z" fill="#c9995444"/><path d="M16 14h16m-8 22V20m-6 3 6 5 6-5m-12 6 6 5 6-5M8 8H5m33 9h4m-2-10v4"/></svg>
+            <span data-label="flour"></span><kbd>F</kbd>
+          </button>
+          <button id="oil" data-aria="oilHint">
+            <svg viewBox="0 0 48 48"><path d="M17 7h14m-11 0v9C5 23 10 37 19 42h10c9-5 14-19-1-26V7Z" fill="#c9995444"/><path d="M17 18c-9-5-14 3-5 13m19-13c9-5 14 3 5 13M24 22q-9 13 0 13t0-13Z"/></svg>
+            <span data-label="oil"></span><kbd>Q</kbd>
+          </button>
+        </div>
+        <div id="guide"></div>
+        <aside id="lesson" role="status" hidden>
+          <img src="./brand/letter-seal.svg" width="44" height="44" alt="">
+          <div><strong></strong><span></span></div>
+        </aside>
+        <button id="talk" aria-keyshortcuts="E" hidden>
+          <svg viewBox="0 0 24 24"><path d="M5 4h14q3 0 3 3v8q0 3-3 3h-8l-6 4v-4q-3 0-3-3V7q0-3 3-3Z"/><path d="M7 10h10m-10 4h6"/></svg>
+          <span data-label="talk"></span><kbd>E</kbd>
+        </button>
+        <div id="danger" role="status" aria-atomic="true" hidden>
+          <div id="pulse"></div>
+          <div id="warning"><span></span><b></b></div>
+        </div>
+        <div id="interlude" hidden role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+          <section>
+            <div class="chapter-mark"><i></i><small data-label="alley"></small><i></i></div>
+            <div id="modal-title"><h2 id="modal-heading"></h2><button data-music data-aria="music" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 17V6l11-3v12M9 10l11-3"/><g fill="currentColor"><ellipse cx="6" cy="17.5" rx="3" ry="2.4"/><ellipse cx="17" cy="15.5" rx="3" ry="2.4"/></g><path class="off" d="M3 3l18 18"/></svg></button>
+              <button id="sound-effects" data-aria="effects" aria-pressed="true">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/><path class="off" d="M3 3l18 18"/></svg>
+              </button>
+            </div>
+            <div id="atlas" hidden></div>
+            <div id="explain"></div>
+            <div id="choices"></div>
+          </section>
+        </div>
+      </div>
+      <header>
+        <div class="identity">
+          <img width="66" height="66" alt="" src="./brand/letter-seal.svg">
+          <div>
+            <h1 data-label="title"></h1>
+            <div class="place" data-label="heading"></div>
+          </div>
+        </div>
+        <div class="actions">
+          <button id="motion" data-aria="pauseWalk" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="pause-icon" d="M8 5v14M16 5v14" stroke-width="4"/>
+              <path class="play-icon" d="M7 4l13 8-13 8Z" fill="currentColor"/>
+            </svg>
+            <span data-label="pause"></span>
+          </button>
+          <button id="quality" data-aria="switchQuality" disabled>
+            <svg viewBox="0 0 24 24" class="quality-mark"><path d="M4 19v-4m7 4V9m7 10V4"/></svg>
+            <span><small data-label="profile"></small><b id="tier"></b></span>
+            <svg viewBox="0 0 24 24"><path d="m8 8 4-4 4 4m0 8-4 4-4-4"/></svg>
+          </button>
+          <button id="reset" data-aria="reset" disabled>
+            <svg viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 1.1 6.5M4 4v6h6"/></svg>
+          </button>
+          <button data-fullscreen id="fullscreen" data-aria="enterFullscreen" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path class="expand" d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+              <path class="collapse" d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+      <section id="message" role="status">
+        <h2 id="notice" data-label="loading"></h2>
+        <progress max="3" value="0"></progress>
+        <button id="retry" hidden data-label="retry"></button>
+      </section>
+      <div class="deck" hidden>
+        <div class="help">
+          <span><svg viewBox="0 0 24 24"><path d="M17 16c3-1 5-2.2 5-4s-4-4-10-4-10 2-10 4 4 4 10 4m-3-3 3 3-3 3"/></svg><span data-label="drag"></span></span>
+          <i></i>
+          <span><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg><span id="zoom-hint"></span></span>
+        </div>
+        <nav data-aria="choose">
+          <button data-view="scene" aria-pressed="true">
+            <svg viewBox="0 0 32 32"><path d="m16 3 5 5-5 5-5-5zM8 11l5 5-5 5-5-5zm16 0 5 5-5 5-5-5zm-8 8 5 5-5 5-5-5z"/></svg>
+            <span data-label="scene"></span>
+          </button>
+          <button data-view="tychicus" aria-pressed="false">
+            <svg viewBox="0 0 32 32"><path d="M16 3c-6 2-9 7-10 16l5 5 5 2 5-2 5-5C25 10 22 5 16 3Z M6 19l-4 6 14 5 14-5-4-6M9 19l2-7 5-3 5 3 2 7M11 16l1 4 4 3 4-3 1-4"/></svg>
+            <span data-label="tychicus"></span>
+          </button>
+          <button data-view="sentinel" aria-pressed="false">
+            <svg viewBox="0 0 32 32"><path d="m10 11-2-3C13 0 26 1 29 11l-6 2M5 18h21l-3-2c-1-9-15-9-16 0Zm4 0v7l6 4v-9m4-2v11l5-4-1-7M15 5l1 4m6-4-2 5"/></svg>
+            <span data-label="sentinel"></span>
+          </button>
+          <button data-view="house" aria-pressed="false">
+            <svg viewBox="0 0 32 32"><path d="M8 26V9l12-5 9 4v16l-12 5-9-3Zm9 3V13L8 9m9 4 12-5M8 13l9 4 12-5M1 26h3v-4h4v-4M21 27v-6l4-2v6"/></svg>
+            <span data-label="house"></span>
+          </button>
+        </nav>
+      </div>
+    </div>
+    <section id="metrics" data-aria="diagnostics">
+      <div class="live"><span id="status" role="status"></span><span data-label="engine"></span></div>
+      <div class="rate"><strong id="rate">–</strong><small data-label="fps"></small></div>
+      <div class="plot">
+        <svg viewBox="0 0 300 72" data-aria="history" preserveAspectRatio="none">
+          <defs><linearGradient id="wash" x1="0" x2="0" y1="0" y2="1">
+            <stop stop-color="#f2bc64" stop-opacity=".34"/>
+            <stop offset="1" stop-color="#f2bc64" stop-opacity="0"/>
+          </linearGradient></defs>
+          <path id="goal"/><path id="fill" fill="url(#wash)"/><path id="trace"/>
+        </svg>
+        <span id="peak"></span>
+      </div>
+      <div><small data-label="calls"></small><span><strong id="calls">–</strong> <em id="maxCalls"></em></span></div>
+      <div><small data-label="triangles"></small><span><strong id="triangles">–</strong> <em id="maxTriangles"></em></span></div>
+      <div><small data-label="memory"></small><span><strong id="heap">–</strong> <em id="unit"></em></span></div>
+      <div><small data-label="dpr"></small><strong id="ratio">–</strong></div>
+      <div class="wide"><small data-label="resolution"></small><strong id="buffer">–</strong></div>
+      <div class="extra"><small data-label="geometries"></small><strong id="geometries">–</strong></div>
+      <div class="extra"><small data-label="textures"></small><strong id="textures">–</strong></div>
+    </section>
+  </main>
+  <aside id="portrait" data-aria="rotate">
+    <div class="turn-panel">
+      <div class="ornament"><img src="./brand/letter-seal.svg" width="70" height="70" alt=""></div>
+      <div class="turn-title" data-label="title"></div>
+      <svg class="turn-art" viewBox="0 0 180 136" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <g opacity=".43" stroke-dasharray="3 7">
+          <rect x="55" y="9" width="60" height="110" rx="10"/>
+        </g>
+        <path d="M133 26q23 10 24 36m-9-8 9 10 9-10M43 113q-21-9-22-35m-8 8 8-10 9 10"/>
+        <rect x="32" y="39" width="116" height="64" rx="9" fill="#162e34"/>
+        <path d="M43 65v12M66 70q14-17 31 0l11 9V61L97 70q-17 17-31 0z"/>
+      </svg>
+      <h2 data-label="rotate"></h2>
+      <p data-label="rotateHint"></p>
+      <button data-fullscreen hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+        <span data-label="enterFullscreen"></span>
+      </button>
+    </div>
+  </aside>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

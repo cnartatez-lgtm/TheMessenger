@@ -46,7 +46,7 @@ if ('IntersectionObserver' in window) {
     sticky.classList.toggle('is-hidden', visible.size > 0);
     sticky.inert = visible.size > 0;
   }, {threshold: 0.1});
-  for (const section of document.querySelectorAll('.download-card, .exhibit')) observer.observe(section);
+  for (const section of document.querySelectorAll('.hero, .download-card, .exhibit')) observer.observe(section);
 }
 
 function openLinkedDetails() {

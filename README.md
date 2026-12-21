@@ -1,10 +1,18 @@
 # The Messenger
 
-The public home of the Windows, macOS and Android development demos: https://cnartatez-lgtm.github.io/TheMessenger/
+[Play in English](https://cnartatez-lgtm.github.io/TheMessenger/play/) · [Jugar en español](https://cnartatez-lgtm.github.io/TheMessenger/jugar/) · [Download for Windows, macOS or Android](https://cnartatez-lgtm.github.io/TheMessenger/#download)
 
 A mobile-first English landing page with gameplay captures, four interactive 3D models from the game and development artwork. GitHub Pages hosts the site. The download cards link to platform-specific files on GitHub Releases.
 
 Created by Christian Nartatez under the leadership of the pastors of EIC Paris.
+
+## Play in a browser
+
+The first chapter is a work in progress. Turn your phone sideways or use WASD and a mouse. Choose Tutorial to learn the three routes to the Fish Gate. A WebGL 2 browser and a connection to load the game are required. Each language saves Story progress separately in local browser storage. Clearing site data removes your saves.
+
+The folders `play/` and `jugar/` contain the English and Spanish production builds. Preserve the relative asset paths and the separate voice tracks. Keep development files, test recordings and Unity source assets out of the public website.
+
+The English letter uses the [World English Bible](https://ebible.org/study/content/texts/engwebp/EP6.html). The Spanish edition uses Versión Biblia Libre (Free Bible Version), © 2025 Jonathan Gallagher, translated by Jonathan Gallagher and Shelly Barrios de Avila. The Spanish biblical text and its adaptations are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [Spanish credits and changes](https://cnartatez-lgtm.github.io/TheMessenger/jugar/scripture/creditos.html). Three.js and Cinzel retain their [MIT](assets/vendor/three-LICENSE.txt) and [OFL](play/brand/Cinzel-OFL.txt) notices.
 
 ## Preview and update
 

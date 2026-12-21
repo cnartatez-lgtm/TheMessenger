@@ -1,0 +1,15 @@
+{
+  "translation": "VBL",
+  "name": "Versión Biblia Libre",
+  "edition": "5.2",
+  "copyright": "© 2025 Jonathan Gallagher",
+  "translators": "Jonathan Gallagher y Shelly Barrios de Avila",
+  "publisher": "Free Bible Ministry",
+  "source": "https://ebible.org/spavbl/EPH06.htm",
+  "notice": "https://ebible.org/spavbl/copyright.htm",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "verses": {
+    "EPH.6.10": "Por último, manténganse firmes en el Señor, y en su poder.",
+    "EPH.6.11": "Vístanse con toda la armadura de Dios para que puedan estar firmes ante los ataques del enemigo."
+  }
+}

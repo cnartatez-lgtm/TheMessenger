@@ -1,0 +1,38 @@
+[
+  {
+    "question": "“You claim to follow the Nazarene. Tell me: which commandment did Jesus call the first and great commandment?”",
+    "answers": [
+      "Love the Lord your God with all your heart, soul, and mind.",
+      "Own the shiniest sandals in all Jerusalem."
+    ],
+    "correctIndex": 0,
+    "reference": "Matthew 22:36–38 (eBible)"
+  },
+  {
+    "question": "“And what did Jesus say is the second commandment?”",
+    "answers": [
+      "Never let your neighbor borrow your favorite donkey.",
+      "Love your neighbor as yourself."
+    ],
+    "correctIndex": 1,
+    "reference": "Matthew 22:39 (eBible)"
+  },
+  {
+    "question": "“Your Teacher spoke boldly about the Sabbath. For whom did he say the Sabbath was made?”",
+    "answers": [
+      "Man.",
+      "Donkeys who are exhausted from carrying everyone's luggage."
+    ],
+    "correctIndex": 0,
+    "reference": "Mark 2:27 (eBible)"
+  },
+  {
+    "question": "“Is it lawful to do good on the Sabbath?”",
+    "answers": [
+      "Only if absolutely nobody notices.",
+      "Yes. Jesus said it is lawful to do good on the Sabbath."
+    ],
+    "correctIndex": 1,
+    "reference": "Matthew 12:10–12 (eBible)"
+  }
+]
