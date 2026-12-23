@@ -1,38 +1,222 @@
 [
   {
+    "id": 1,
     "question": "«Dime, ¿cuál dijo Jesús que era el mandamiento más importante de la ley?»",
     "answers": [
       "Ama al Señor tu Dios en todo lo que piensas, en todo lo que sientes, y en todo lo que haces.",
       "Tener las sandalias más brillantes de toda Jerusalén."
     ],
     "correctIndex": 0,
-    "reference": "Mateo 22:36–38 · VBL"
+    "reference": "Mateo 22:36–38 · VBL",
+    "studyHint": "Piensa en aquel a quien oras cada día."
   },
   {
-    "question": "«¿Y cuál dijo Jesús que era el segundo mandamiento?»",
+    "id": 2,
+    "question": "«¿Cuál dijo Jesús que era el segundo mandamiento?»",
     "answers": [
       "Nunca le prestes tu burro favorito a tu vecino.",
       "Ama a tu prójimo como a ti mismo."
     ],
     "correctIndex": 1,
-    "reference": "Mateo 22:39 · VBL"
+    "reference": "Mateo 22:39 · VBL",
+    "studyHint": "Piensa en cómo te gustaría que te tratara tu vecino."
   },
   {
-    "question": "«¿Qué dijo Jesús sobre el sábado?»",
+    "id": 3,
+    "question": "«¿Para quién dijo Jesús que se hizo el sábado?»",
     "answers": [
       "El sábado fue hecho para beneficio de ustedes, y no ustedes para beneficio del sábado.",
       "El sábado se hizo para que descansaran los burros del mercado."
     ],
     "correctIndex": 0,
-    "reference": "Marcos 2:27 · VBL"
+    "reference": "Marcos 2:27 · VBL",
+    "studyHint": "¿Quién recibe el regalo de un día de descanso?"
   },
   {
+    "id": 4,
     "question": "«Según Jesús, ¿permite la ley hacer el bien en sábado?»",
     "answers": [
       "Solo si nadie se da cuenta.",
       "De modo que sí, es permitido hacer el bien en Sábado."
     ],
     "correctIndex": 1,
-    "reference": "Mateo 12:10–12 · VBL"
+    "reference": "Mateo 12:10–12 · VBL",
+    "studyHint": "¿Dejarías a una oveja en un pozo hasta el día siguiente?"
+  },
+  {
+    "id": 5,
+    "question": "«¿Qué le dijo Jesús a Nicodemo que debía hacer para ver el reino de Dios?»",
+    "answers": [
+      "Nacer de nuevo.",
+      "Memorizar los nombres de sus antepasados hasta llegar a Abraham."
+    ],
+    "correctIndex": 0,
+    "reference": "Juan 3:1–3 · VBL",
+    "studyHint": "Nicodemo se preguntó si podía volver al vientre de su madre."
+  },
+  {
+    "id": 6,
+    "question": "«Dime, según Jesús, ¿quién necesita un médico?»",
+    "answers": [
+      "Los sanos que quieren saber si ya les creció la barba.",
+      "Los enfermos."
+    ],
+    "correctIndex": 1,
+    "reference": "Mateo 9:11–12 · VBL",
+    "studyHint": "Piensa en quién necesita que lo curen."
+  },
+  {
+    "id": 7,
+    "question": "«¿A quiénes vino Jesús a llamar al arrepentimiento?»",
+    "answers": [
+      "A los pecadores.",
+      "A quienes les rechinan las sandalias en la sinagoga."
+    ],
+    "correctIndex": 0,
+    "reference": "Mateo 9:12–13 · VBL",
+    "studyHint": "Arrepentirse es reconocer el mal que hicimos y cambiar de rumbo."
+  },
+  {
+    "id": 8,
+    "question": "«Le preguntamos a Jesús por los impuestos. ¿Qué dijo que había que darle al César?»",
+    "answers": [
+      "¡Nada! Esconde la moneda en la sandalia y sal corriendo.",
+      "Lo que le pertenece al César."
+    ],
+    "correctIndex": 1,
+    "reference": "Mateo 22:15–21 · VBL",
+    "studyHint": "¿De quién era la cara que aparecía en la moneda?"
+  },
+  {
+    "id": 9,
+    "question": "«¿Qué enseñó Jesús sobre cómo tratar a los enemigos?»",
+    "answers": [
+      "Amarlos y orar por quienes nos persiguen.",
+      "Anotarlos en un rollo titulado «Gente a la que jamás volveré a hablar»."
+    ],
+    "correctIndex": 0,
+    "reference": "Mateo 5:43–44 · VBL",
+    "studyHint": "Jesús nos pidió amar incluso a quienes nos hacen daño."
+  },
+  {
+    "id": 10,
+    "question": "«Si alguien te da una bofetada, ¿qué dijo Jesús que hicieras?»",
+    "answers": [
+      "Retarlo a un concurso de lanzamiento de sandalias.",
+      "Poner también la otra mejilla."
+    ],
+    "correctIndex": 1,
+    "reference": "Mateo 5:38–39 · VBL",
+    "studyHint": "Jesús enseñó a responder sin vengarse."
+  },
+  {
+    "id": 11,
+    "question": "«¿Cómo se dirigió Jesús a Dios al enseñar a sus discípulos a orar?»",
+    "answers": [
+      "Lo llamó Padre nuestro, el que está en el cielo.",
+      "Lo llamó ilustrísimo guardián de las llaves de la sinagoga."
+    ],
+    "correctIndex": 0,
+    "reference": "Mateo 6:9 · VBL",
+    "studyHint": "Jesús nos enseñó a hablar con Dios como hijos suyos."
+  },
+  {
+    "id": 12,
+    "question": "«Según Jesús, ¿cómo debes ayudar a quien lo necesita?»",
+    "answers": [
+      "Con trompetas, banderas y alguien que grite tu nombre.",
+      "En secreto, sin buscar aplausos."
+    ],
+    "correctIndex": 1,
+    "reference": "Mateo 6:1–4 · VBL",
+    "studyHint": "Tu Padre ve lo que haces aunque nadie más te vea."
+  },
+  {
+    "id": 13,
+    "question": "«¿Qué les dijo Jesús a sus discípulos que hicieran al ayunar?»",
+    "answers": [
+      "Lavarse la cara y ponerse aceite en la cabeza para que nadie lo notara.",
+      "Poner cara triste y llevar un cartel que diga «¡NO HE COMIDO!»."
+    ],
+    "correctIndex": 0,
+    "reference": "Mateo 6:16–18 · VBL",
+    "studyHint": "El ayuno queda entre tú y Dios."
+  },
+  {
+    "id": 14,
+    "question": "«¿Cómo enseñó Jesús que debemos tratar a los demás?»",
+    "answers": [
+      "Gastarles una broma antes de que se les ocurra a ellos.",
+      "Como queremos que nos traten a nosotros."
+    ],
+    "correctIndex": 1,
+    "reference": "Mateo 7:12 · VBL",
+    "studyHint": "Ponte en el lugar de la otra persona antes de actuar."
+  },
+  {
+    "id": 15,
+    "question": "«Según Jesús, ¿qué puerta lleva a la vida?»",
+    "answers": [
+      "La puerta estrecha.",
+      "La puerta enorme con comida gratis y doce músicos."
+    ],
+    "correctIndex": 0,
+    "reference": "Mateo 7:13–14 · VBL",
+    "studyHint": "Jesús habló de un camino que pocos encuentran."
+  },
+  {
+    "id": 16,
+    "question": "«¿Cómo dijo Jesús que reconoceríamos a los falsos profetas?»",
+    "answers": [
+      "Midiéndoles la barba.",
+      "Por sus frutos."
+    ],
+    "correctIndex": 1,
+    "reference": "Mateo 7:15–20 · VBL",
+    "studyHint": "¿Qué crece en un árbol sano?"
+  },
+  {
+    "id": 17,
+    "question": "«Hablamos de lavarse las manos. Según Jesús, ¿qué hace impura a una persona?»",
+    "answers": [
+      "El mal que sale de su boca y nace en su corazón.",
+      "Comer pan sin lavarse las manos al ritmo de siete trompetas."
+    ],
+    "correctIndex": 0,
+    "reference": "Mateo 15:10–20 · VBL",
+    "studyHint": "Piensa en las palabras que salen de la boca y de dónde vienen."
+  },
+  {
+    "id": 18,
+    "question": "«¿Para qué dijo Jesús que vino el Hijo del Hombre?»",
+    "answers": [
+      "Para que lo llevaran en una silla de oro y le dieran uvas en la boca.",
+      "Para servir y dar su vida para rescatar a muchos."
+    ],
+    "correctIndex": 1,
+    "reference": "Mateo 20:28 · VBL",
+    "studyHint": "Jesús puso su propia vida como ejemplo de cómo cuidar a los demás."
+  },
+  {
+    "id": 19,
+    "question": "«Tomás preguntó por el camino. ¿Qué dijo Jesús de sí mismo?»",
+    "answers": [
+      "Que él es el camino, la verdad y la vida.",
+      "Que conocía un atajo secreto detrás del templo."
+    ],
+    "correctIndex": 0,
+    "reference": "Juan 14:5–6 · VBL",
+    "studyHint": "Tomás buscaba una ruta y Jesús le habló de una persona."
+  },
+  {
+    "id": 20,
+    "question": "«Interrogaron a Pedro en Jerusalén. ¿En nombre de quién dijo que hay salvación?»",
+    "answers": [
+      "En el de quien tenga la túnica más elegante y grite más fuerte.",
+      "En el de Jesucristo de Nazaret."
+    ],
+    "correctIndex": 1,
+    "reference": "Hechos 4:7–12 · VBL",
+    "studyHint": "Pedro habló de aquel a quien crucificaron y Dios resucitó."
   }
 ]
