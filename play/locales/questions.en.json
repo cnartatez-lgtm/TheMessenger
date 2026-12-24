@@ -1,38 +1,222 @@
 [
   {
+    "id": 1,
     "question": "“You claim to follow the Nazarene. Tell me: which commandment did Jesus call the first and great commandment?”",
     "answers": [
       "Love the Lord your God with all your heart, soul, and mind.",
       "Own the shiniest sandals in all Jerusalem."
     ],
     "correctIndex": 0,
-    "reference": "Matthew 22:36–38 (eBible)"
+    "reference": "Matthew 22:36–38 (eBible)",
+    "studyHint": "Jesus named whom to love first. Think of the One to whom we pray."
   },
   {
-    "question": "“And what did Jesus say is the second commandment?”",
+    "id": 2,
+    "question": "“What did Jesus say is the second commandment?”",
     "answers": [
       "Never let your neighbor borrow your favorite donkey.",
       "Love your neighbor as yourself."
     ],
     "correctIndex": 1,
-    "reference": "Matthew 22:39 (eBible)"
+    "reference": "Matthew 22:39 (eBible)",
+    "studyHint": "The first commandment names God. The second asks whom to love in everyday life."
   },
   {
+    "id": 3,
     "question": "“Your Teacher spoke boldly about the Sabbath. For whom did he say the Sabbath was made?”",
     "answers": [
       "Man.",
       "Donkeys who are exhausted from carrying everyone's luggage."
     ],
     "correctIndex": 0,
-    "reference": "Mark 2:27 (eBible)"
+    "reference": "Mark 2:27 (eBible)",
+    "studyHint": "Think about who receives the gift of a day of rest."
   },
   {
+    "id": 4,
     "question": "“Is it lawful to do good on the Sabbath?”",
     "answers": [
       "Only if absolutely nobody notices.",
       "Yes. Jesus said it is lawful to do good on the Sabbath."
     ],
     "correctIndex": 1,
-    "reference": "Matthew 12:10–12 (eBible)"
+    "reference": "Matthew 12:10–12 (eBible)",
+    "studyHint": "Jesus used the example of lifting a sheep out of a pit that day."
+  },
+  {
+    "id": 5,
+    "question": "“Jesus spoke with Nicodemus. What did he say must happen before someone can see God’s Kingdom?”",
+    "answers": [
+      "He must be born anew.",
+      "He must memorize every name in his family tree back to Abraham."
+    ],
+    "correctIndex": 0,
+    "reference": "John 3:1–3 (eBible)",
+    "studyHint": "Jesus compared beginning life with God to a new birth."
+  },
+  {
+    "id": 6,
+    "question": "“Your Teacher compared sinners to sick people. Who did he say needs a physician?”",
+    "answers": [
+      "Healthy people who want a very expensive checkup.",
+      "Those who are sick."
+    ],
+    "correctIndex": 1,
+    "reference": "Matthew 9:11–12 (eBible)",
+    "studyHint": "Jesus compared a doctor’s work to helping people who need healing."
+  },
+  {
+    "id": 7,
+    "question": "“Whom did Jesus say he came to call to repentance?”",
+    "answers": [
+      "Sinners.",
+      "People whose sandals squeak during synagogue."
+    ],
+    "correctIndex": 0,
+    "reference": "Matthew 9:12–13 (eBible)",
+    "studyHint": "Think of the people who need a new beginning."
+  },
+  {
+    "id": 8,
+    "question": "“We once questioned Jesus about paying taxes. What did he say should be given to Caesar?”",
+    "answers": [
+      "Absolutely nothing—hide the denarius in your sandal and run!",
+      "The things that are Caesar’s."
+    ],
+    "correctIndex": 1,
+    "reference": "Matthew 22:15–21 (eBible)",
+    "studyHint": "Jesus asked whose image was stamped on the coin."
+  },
+  {
+    "id": 9,
+    "question": "“What did Jesus command his followers to do to their enemies?”",
+    "answers": [
+      "Love them, bless them, do good to them, and pray for them.",
+      "Keep a very detailed scroll titled “People I Shall Never Speak To Again.”"
+    ],
+    "correctIndex": 0,
+    "reference": "Matthew 5:43–44 (eBible)",
+    "studyHint": "Think of what Jesus asked his followers to do even for people who hurt them."
+  },
+  {
+    "id": 10,
+    "question": "“If someone strikes you on your right cheek, what did Jesus say to do?”",
+    "answers": [
+      "Challenge him to a sandal-throwing contest.",
+      "Turn to him the other also."
+    ],
+    "correctIndex": 1,
+    "reference": "Matthew 5:38–39 (eBible)",
+    "studyHint": "Jesus described a response that breaks the cycle of getting even."
+  },
+  {
+    "id": 11,
+    "question": "“When Jesus taught his disciples how to pray, with what words did he begin?”",
+    "answers": [
+      "“Our Father in heaven…”",
+      "“O highly respected keeper of the synagogue treasury…”"
+    ],
+    "correctIndex": 0,
+    "reference": "Matthew 6:9 (eBible)",
+    "studyHint": "Before asking for bread, Jesus named the One he was speaking to."
+  },
+  {
+    "id": 12,
+    "question": "“According to Jesus, how should merciful deeds be done?”",
+    "answers": [
+      "With trumpets, banners, and someone shouting your name.",
+      "In secret, rather than for people to see."
+    ],
+    "correctIndex": 1,
+    "reference": "Matthew 6:1–4 (eBible)",
+    "studyHint": "Jesus spoke of the Father who sees even when nobody else is watching."
+  },
+  {
+    "id": 13,
+    "question": "“When his followers fast, what did Jesus tell them to do?”",
+    "answers": [
+      "Anoint their head and wash their face, so people do not see that they are fasting.",
+      "Wear the saddest face possible and carry a sign saying, “I HAVE NOT EATEN.”"
+    ],
+    "correctIndex": 0,
+    "reference": "Matthew 6:16–18 (eBible)",
+    "studyHint": "Jesus asked people to keep the reason for their fast between themselves and God."
+  },
+  {
+    "id": 14,
+    "question": "“Jesus summarized how we should treat other people. What did he say?”",
+    "answers": [
+      "Do it to them first, before they get any ideas.",
+      "Whatever you desire for people to do to you, you shall also do to them."
+    ],
+    "correctIndex": 1,
+    "reference": "Matthew 7:12 (eBible)",
+    "studyHint": "Imagine yourself in the other person’s place before you act."
+  },
+  {
+    "id": 15,
+    "question": "“Which gate did Jesus say leads to life?”",
+    "answers": [
+      "The narrow gate.",
+      "The enormous gate with free snacks and twelve musicians."
+    ],
+    "correctIndex": 0,
+    "reference": "Matthew 7:13–14 (eBible)",
+    "studyHint": "Jesus contrasted the crowded road with a smaller entrance."
+  },
+  {
+    "id": 16,
+    "question": "“Jesus warned about false prophets. How did he say you would recognize them?”",
+    "answers": [
+      "By measuring the length of their beards.",
+      "By their fruits."
+    ],
+    "correctIndex": 1,
+    "reference": "Matthew 7:15–20 (eBible)",
+    "studyHint": "Jesus used an image from a tree. Think about what a healthy tree produces."
+  },
+  {
+    "id": 17,
+    "question": "“The Pharisees complained about eating with unwashed hands. According to Jesus, what actually defiles a person?”",
+    "answers": [
+      "What proceeds out of the mouth, coming from the heart.",
+      "Eating bread without performing the Official Seven-Step Hand-Washing Ceremony™."
+    ],
+    "correctIndex": 0,
+    "reference": "Matthew 15:10–20 (eBible)",
+    "studyHint": "Jesus turned the conversation from what goes into the mouth to what comes from within."
+  },
+  {
+    "id": 18,
+    "question": "“Why did Jesus say the Son of Man came?”",
+    "answers": [
+      "To be carried everywhere on a golden chair while people fed him grapes.",
+      "To serve, and to give his life as a ransom for many."
+    ],
+    "correctIndex": 1,
+    "reference": "Matthew 20:28 (eBible)",
+    "studyHint": "Jesus used his own life as an example of caring for others."
+  },
+  {
+    "id": 19,
+    "question": "“Thomas asked Jesus about the way. What did Jesus say about himself?”",
+    "answers": [
+      "“I am the way, the truth, and the life.”",
+      "“I know a secret shortcut behind the Temple.”"
+    ],
+    "correctIndex": 0,
+    "reference": "John 14:5–6 (eBible)",
+    "studyHint": "When Thomas asked for directions, Jesus answered by speaking about himself."
+  },
+  {
+    "id": 20,
+    "question": "“Peter was questioned by the rulers in Jerusalem. In whose name did he say salvation is found?”",
+    "answers": [
+      "Whoever has the most impressive robe and the loudest voice.",
+      "Jesus Christ of Nazareth."
+    ],
+    "correctIndex": 1,
+    "reference": "Acts 4:7–12 (eBible)",
+    "studyHint": "Peter pointed to the one who had been crucified and raised."
   }
 ]
