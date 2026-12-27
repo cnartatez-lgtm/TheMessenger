@@ -1,7 +1,7 @@
 // This worker controls only this pilot's subdirectory. IndexedDB owns the
 // binary packs on both HTTPS and private HTTP. Never cache unrelated pages.
-const release="51ccacb622d36997"
-const resources=["assets/index-DxYXsbsB.js","assets/Cinzel-Dzu6Mfm8.ttf","assets/index-CRlBMQxW.css","index.html","llegada.html"]
+const release="e338564a9d57e4fb"
+const resources=["assets/index-vYzezozL.js","assets/Cinzel-Dzu6Mfm8.ttf","assets/index-CwjEC4Xj.css","index.html","llegada.html"]
 const prefix='tm-patios:'+self.registration.scope+':'
 const key=prefix+release
 const home=new URL('index.html',self.registration.scope).href
