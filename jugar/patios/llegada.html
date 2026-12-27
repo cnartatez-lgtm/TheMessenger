@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#122e30">
   <link rel="icon" href="data:,">
   <title>Los patios del agua · The Messenger</title>
-  <script type="module" crossorigin src="./assets/index-DWUcQtWI.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BJpvTW25.css">
+  <script type="module" crossorigin src="./assets/index-DG2feVnc.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Ch5JITFs.css">
 </head>
 <body>
   <canvas id="world"></canvas>
@@ -19,6 +19,7 @@
       <div id="loading" role="status">Preparando el barrio…</div>
       <div id="ready" hidden>
         <button id="enter" class="main">Comenzar <span>→</span></button>
+        <button data-controls type="button"></button>
         <button id="bench">Probar rendimiento</button>
         <button id="backTitle">Menú principal</button>
       </div>
@@ -42,7 +43,7 @@
     <div id="goal"><b id="bearing">➤</b><div><strong id="target"></strong><small id="zone"></small></div></div>
     <div id="alert" hidden></div>
     <div id="ledge" hidden></div>
-    <div id="pad" aria-label="Mover"><i></i></div>
+    <div id="pad" aria-label="Mover a Tíquico" role="group"></div>
     <button id="talk" class="main" hidden>Hablar</button>
     <div id="moves">
       <button id="flour" title="Mantén y arrastra para apuntar · F"><svg viewBox="0 0 32 32"><path d="M12 9L9 4L15 5L22 3L20 9C31 18 30 28 22 28H10C2 28 2 18 12 9ZM11 10H22M16 25V15M12 15L16 18L20 15M12 19L16 22L20 19"/></svg>Harina<b></b></button>
@@ -51,7 +52,7 @@
       <button id="jump" title="Saltar · Espacio"><svg viewBox="0 0 32 32"><path d="M7 15L16 6L25 15M16 7V24M7 27H25"/></svg><span id="jumpLabel">Saltar</span></button>
     </div>
   </div>
-  <aside id="modal" hidden><article><h2 id="heading"></h2><p id="desc"></p><div id="table"></div><button class="main" id="resume">Continuar</button><button id="home">Volver a la portada</button></article></aside>
+  <aside id="modal" hidden><article><h2 id="heading"></h2><p id="desc"></p><div id="table"></div><button class="main" id="resume">Continuar</button><button data-controls id="configure" type="button">Controles</button><button id="home">Volver a la portada</button></article></aside>
   <div id="running" hidden><span></span><button id="cancel">Salir</button></div>
   <footer><span id="fps"></span><span id="draw"></span><span id="tri"></span><span id="heap"></span><span id="cache"></span></footer>
   <div id="rotate"><span>⤾</span><strong>Los patios del agua</strong><small id="rotateHint">Juega en horizontal</small><button class="main" id="rotateFull"><span>Pantalla completa</span></button></div>

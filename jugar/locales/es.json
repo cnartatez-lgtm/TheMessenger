@@ -169,7 +169,7 @@
   "asking": "Se acerca",
   "evade": "Primero pierde al guardia",
   "seconds": "s",
-  "howTouch": "Empuja más para correr. Toca la cámara para cambiar de vista. Arrastra para mirar en modo libre.",
+  "howTouch": "Empuja más para correr. Arrastra para mirar. Toca la cámara para cambiar entre Libre y Seguir.",
   "howPC": "Muévete con WASD o las flechas y corre con Mayús. Arrastra para mirar en modo libre. V cambia la cámara.",
   "howRoofs": "Salta para agarrarte. Muévete a los lados, hacia arriba para trepar o hacia abajo para soltarte.",
   "howStealth": "En amarillo, se acercan tras 2 s. Quédate quieto en sigilo 3 s para despistarlos. En naranja, aléjate en sigilo. En rojo, busca refugio.",

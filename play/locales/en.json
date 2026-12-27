@@ -178,7 +178,7 @@
   "asking": "Approaching",
   "evade": "Lose the guard first",
   "seconds": "s",
-  "howTouch": "Push farther to run. Tap the camera for Free or Follow. Drag to look in Free.",
+  "howTouch": "Push farther to run. Drag to look. Tap the camera to switch between Free and Follow.",
   "howPC": "WASD or arrows to move, Shift to run. Drag to look in Free. V switches to Follow.",
   "howRoofs": "Jump to grab a ledge. Move sideways, up to climb or down to drop.",
   "howStealth": "Gold — guards approach after 2 seconds. Stop in Stealth for 3 seconds to fool them. Orange — sneak away or hide. Red — run for cover.",

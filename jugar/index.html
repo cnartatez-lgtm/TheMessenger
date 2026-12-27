@@ -18,8 +18,8 @@
   <meta property="og:url" content="https://cnartatez-lgtm.github.io/TheMessenger/jugar/">
   <meta property="og:image" content="https://cnartatez-lgtm.github.io/TheMessenger/assets/the-messenger-jerusalem.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="module" crossorigin src="./assets/index-GPm8tmvb.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-sD_6nkHM.css">
+  <script type="module" crossorigin src="./assets/index-DPOy1DgJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-5f2TLQhw.css">
 </head>
 <body>
   <main>
@@ -133,10 +133,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4q1 0 1 1v11H2V8q0-1 1-1Z"/><circle cx="12" cy="12.7" r="3.8"/></svg>
           <span data-label="cameraFree"></span><kbd>V</kbd>
         </button>
-        <div id="stick" data-aria="moveHero" role="group">
-          <svg viewBox="0 0 100 100"><path d="M44 11L50 5L56 11M44 89L50 95L56 89M11 44L5 50L11 56M89 44L95 50L89 56"/></svg>
-          <div id="thumb"></div><small id="pace"></small>
-        </div>
+        <div id="stick" data-aria="moveHero" role="group"></div>
         <div id="moves">
           <button id="jump" data-aria="jump">
             <svg viewBox="0 0 48 48" aria-hidden="true">
@@ -179,6 +176,7 @@
               <button id="sound-effects" data-aria="effects" aria-pressed="true">
                 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/><path class="off" d="M3 3l18 18"/></svg>
               </button>
+              <button id="pause-controls" data-controls type="button"></button>
             </div>
             <div id="atlas" hidden></div>
             <div id="explain"></div>
@@ -195,6 +193,7 @@
           </div>
         </div>
         <div class="actions">
+          <button id="title-controls" data-controls type="button"></button>
           <button id="motion" data-aria="pauseWalk" disabled>
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path class="pause-icon" d="M8 5v14M16 5v14" stroke-width="4"/>

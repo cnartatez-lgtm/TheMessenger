@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#122e30">
   <link rel="icon" href="data:,">
   <title>The Water Courts · The Messenger</title>
-  <script type="module" crossorigin src="./assets/index-UVi22qZF.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bu2sBFYR.css">
+  <script type="module" crossorigin src="./assets/index-DxYXsbsB.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CRlBMQxW.css">
 </head>
 <body>
   <canvas id="world"></canvas>
@@ -19,6 +19,7 @@
       <div id="loading" role="status">Loading the district…</div>
       <div id="ready" hidden>
         <button id="enter" class="main">Start <span>→</span></button>
+        <button data-controls type="button"></button>
         <button id="bench">Test performance</button>
         <button id="backTitle">Main menu</button>
       </div>
@@ -42,7 +43,7 @@
     <div id="goal"><b id="bearing">➤</b><div><strong id="target"></strong><small id="zone"></small></div></div>
     <div id="alert" hidden></div>
     <div id="ledge" hidden></div>
-    <div id="pad" aria-label="Move"><i></i></div>
+    <div id="pad" aria-label="Move Tychicus" role="group"></div>
     <button id="talk" class="main" hidden>Talk</button>
     <div id="moves">
       <button id="flour" title="Hold and drag to aim · F"><svg viewBox="0 0 32 32"><path d="M12 9L9 4L15 5L22 3L20 9C31 18 30 28 22 28H10C2 28 2 18 12 9ZM11 10H22M16 25V15M12 15L16 18L20 15M12 19L16 22L20 19"/></svg>Flour<b></b></button>
@@ -51,7 +52,7 @@
       <button id="jump" title="Jump · Space"><svg viewBox="0 0 32 32"><path d="M7 15L16 6L25 15M16 7V24M7 27H25"/></svg><span id="jumpLabel">Jump</span></button>
     </div>
   </div>
-  <aside id="modal" hidden><article><h2 id="heading"></h2><p id="desc"></p><div id="table"></div><button class="main" id="resume">Resume</button><button id="home">Main menu</button></article></aside>
+  <aside id="modal" hidden><article><h2 id="heading"></h2><p id="desc"></p><div id="table"></div><button class="main" id="resume">Resume</button><button data-controls id="configure" type="button">Controls</button><button id="home">Main menu</button></article></aside>
   <div id="running" hidden><span></span><button id="cancel">Exit</button></div>
   <footer><span id="fps"></span><span id="draw"></span><span id="tri"></span><span id="heap"></span><span id="cache"></span></footer>
   <div id="rotate"><span>⤾</span><strong>The Water Courts</strong><small id="rotateHint">Play in landscape</small><button class="main" id="rotateFull"><span>Fullscreen</span></button></div>
