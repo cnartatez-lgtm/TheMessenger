@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#122931">
   <link rel="icon" type="image/svg+xml" href="./brand/letter-seal.svg">
-  <title>The Messenger · La carta de Tíquico</title>
-  <meta name="description" content="Juega en español. Cruza la Puerta del Pescado, explora Los patios del agua y reúne los tres fragmentos de la carta.">
+  <title>The Messenger · La carta</title>
+  <meta name="description" content="Juega con Tíquico o Rode. Esquiva a los guardias, reúne los fragmentos de las cartas y cruza el río en tres capítulos ambientados en Jerusalén.">
   <link rel="canonical" href="https://cnartatez-lgtm.github.io/TheMessenger/jugar/">
   <link rel="alternate" hreflang="en" href="https://cnartatez-lgtm.github.io/TheMessenger/play/">
   <link rel="alternate" hreflang="es" href="https://cnartatez-lgtm.github.io/TheMessenger/jugar/">
   <link rel="apple-touch-icon" href="../assets/letter-180.png">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:title" content="The Messenger · La carta de Tíquico">
-  <meta property="og:description" content="Juega en español. Cruza la Puerta del Pescado, explora Los patios del agua y reúne los tres fragmentos de la carta.">
+  <meta property="og:title" content="The Messenger · La carta">
+  <meta property="og:description" content="Juega con Tíquico o Rode. Esquiva a los guardias, reúne los fragmentos de las cartas y cruza el río en tres capítulos ambientados en Jerusalén.">
   <meta property="og:url" content="https://cnartatez-lgtm.github.io/TheMessenger/jugar/">
   <meta property="og:image" content="https://cnartatez-lgtm.github.io/TheMessenger/assets/the-messenger-jerusalem.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="module" crossorigin src="./assets/index-9OI6VvfN.js"></script>
+  <script type="module" crossorigin src="./assets/index-BqU-ZxoV.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BYqld77P.css">
 </head>
 <body>
@@ -56,6 +56,18 @@
               <button id="cancel" data-label="back"></button>
             </div>
             <small id="volatile" hidden data-label="temporary"></small>
+          </div>
+          <div id="messenger-picker" role="group" aria-labelledby="messenger-heading">
+            <div id="messenger-heading">Jugar como</div>
+            <div class="messenger-pair">
+              <button type="button" data-messenger="tychicus" aria-pressed="true">
+                <img src="./messengers/tychicus.webp" width="48" height="48" alt="">Tíquico
+              </button>
+              <button type="button" data-messenger="rhoda" aria-pressed="false">
+                <img src="./messengers/rhoda-fitted.webp" width="48" height="48" alt="">Rode
+              </button>
+            </div>
+            <div id="messenger-status" role="status" hidden></div>
           </div>
         </div>
         <div id="reel" hidden>
